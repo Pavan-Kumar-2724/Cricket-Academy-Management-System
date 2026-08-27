@@ -1,0 +1,122 @@
+	/*=========================================
+        NAVBAR
+==========================================*/
+
+.navbar{
+
+    background:rgba(0,0,0,.20)!important;
+
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    transition:.4s;
+
+    padding:15px 0;
+
+}
+
+.navbar-brand{
+
+    color:#ffc107!important;
+
+    font-size:30px;
+
+    font-weight:bold;
+
+}
+
+.nav-link{
+
+    color:white!important;
+
+    font-size:17px;
+
+    margin-left:20px;
+
+    position:relative;
+
+    transition:.4s;
+
+}
+
+.nav-link::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:0;
+
+    height:2px;
+
+    left:0;
+
+    bottom:0;
+
+    background:#ffc107;
+
+    transition:.4s;
+
+}
+
+.nav-link:hover::after{
+
+    width:100%;
+
+}
+
+.nav-link:hover{
+
+    color:#ffc107!important;
+
+}
+
+.navbar-toggler{
+
+    border:none;
+
+}
+/*=========================================
+        Dashboard Cards
+==========================================*/
+
+.card{
+
+border:none;
+
+border-radius:20px;
+
+transition:.4s;
+
+overflow:hidden;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 20px 45px rgba(0,0,0,.40);
+
+}
+
+.card h1{
+
+font-size:50px;
+
+}
+
+.card h3{
+
+font-weight:bold;
+
+margin-top:10px;
+
+}
+
+.card p{
+
+font-size:18px;
+
+}
